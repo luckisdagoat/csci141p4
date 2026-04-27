@@ -7,7 +7,7 @@ public abstract class PowerPlant {
 	}
 	
 	public String toString() {
-		return(getClass().getName() + " power plant with " + String.valueOf(power) + " kW");
+	    return getClass().getSimpleName() + " power plant with " + power + " kW";
 	}
 	
 	public int getPower() {
